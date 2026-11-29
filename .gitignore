@@ -1,0 +1,41 @@
+# Environment & local secrets
+.env
+.env.*
+*.env
+
+# Database credentials & SQL dumps containing user records
+connect.php
+database/
+*.sql
+*.sqlite
+*.sqlite3
+
+# Logs, backups, caches & temporary files
+*.log
+*.bak
+*.tmp
+*.temp
+*.swp
+*~
+prod_image/*_rqa_*
+
+# OS generated metadata files
+.DS_Store
+css/.DS_Store
+images/.DS_Store
+js/.DS_Store
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.sublime-*
+
+# Dependency & archive folders
+vendor/
+node_modules/
+*.zip
+*.rar
+*.7z
